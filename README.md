@@ -126,7 +126,7 @@ High-performance cryptographic primitives for blockchain applications.
 - **[v0.3.0-M3 Release Notes](docs/releases/v0.3.0-M3-release-notes.md)** — V2 application execution, durable voting, authenticated activation and crypto/TLS updates
 - **[v0.3.0-M2 Release Notes](docs/releases/v0.3.0-M2-release-notes.md)** — Exact pipeline recovery and admission hardening, M1 migration, and artifact verification
 - **[v0.3.0-M2 Integration Guide](docs/releases/v0.3.0-M2-integration-guide.md)** — Application profile activation and exact-pipeline integration
-- **[v0.2.13 Release Notes](https://github.com/sigilaris/sigilaris/releases/tag/v0.2.13)** — signed memo transactions
+- **[v0.2.13 maintenance tag](https://github.com/sigilaris/sigilaris/tree/v0.2.13)** — signed memo transactions
 - **[v0.2.12 Release Notes](docs/releases/v0.2.12-release-notes.md)** — Published BigNat canonical-boundary fix, upgrade notes, and final verification
 - **[GitHub Releases](https://github.com/sigilaris/sigilaris/releases)** — Release notes and artifacts
 - **[GitHub Repository](https://github.com/sigilaris/sigilaris)** — Source code and examples
